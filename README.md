@@ -27,22 +27,22 @@ You need [Git](https://git-scm.com) and Claude Code.
 ### macOS or Linux
 
 ```bash
-git clone https://github.com/byteweb-in/production-ready-checklist.git
 mkdir -p ~/.claude/skills
-cp -R production-ready-checklist/production-ready-checklist ~/.claude/skills/
+git clone https://github.com/byteweb-in/production-ready-checklist.git ~/.claude/skills/production-ready-checklist
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/byteweb-in/production-ready-checklist.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills"
-Copy-Item -Recurse -Force production-ready-checklist\production-ready-checklist "$HOME\.claude\skills\"
+git clone https://github.com/byteweb-in/production-ready-checklist.git "$HOME\.claude\skills\production-ready-checklist"
 ```
+
+If Git says the folder already exists, delete or rename the old `production-ready-checklist` folder and run the command again.
 
 ### For one project only
 
-Copy the inner `production-ready-checklist` folder into that project's `.claude/skills/` folder and commit it. Everyone who works on the project then gets the skill.
+Create a `.claude/skills/production-ready-checklist/` folder in that project. Copy `SKILL.md`, `LICENSE` and the `references` folder into it, then commit. Everyone who works on the project then gets the skill.
 
 Restart Claude Code if the command does not appear.
 
@@ -88,22 +88,23 @@ This skill reduces risk. It does not prove that a project is secure, and Claude 
 ```
 README.md
 LICENSE
-production-ready-checklist/
-  LICENSE
-  SKILL.md               Modes, project tiers, report format and rules
-  references/
-    security.md
-    vulnerabilities.md
-    reliability.md
-    scalability.md
-    shipping.md
-    performance.md
-    ux.md
+SKILL.md               Modes, project tiers, report format and rules
+references/
+  security.md
+  vulnerabilities.md
+  reliability.md
+  scalability.md
+  shipping.md
+  performance.md
+  ux.md
 ```
 
 ## Update
 
-Run `git pull` in the cloned folder, then repeat the copy step.
+```bash
+cd ~/.claude/skills/production-ready-checklist
+git pull
+```
 
 ## Contribute
 
