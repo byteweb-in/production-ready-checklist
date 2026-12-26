@@ -22,12 +22,12 @@ Checks depend on the project. A small website is not failed for lacking load bal
 
 ## Install
 
-You need [Git](https://git-scm.com) and Claude Code. Replace `YOUR-USERNAME` with the GitHub account that hosts this repository.
+You need [Git](https://git-scm.com) and Claude Code.
 
 ### macOS or Linux
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/production-ready-checklist.git
+git clone https://github.com/byteweb-in/production-ready-checklist.git
 mkdir -p ~/.claude/skills
 cp -R production-ready-checklist/production-ready-checklist ~/.claude/skills/
 ```
@@ -35,7 +35,7 @@ cp -R production-ready-checklist/production-ready-checklist ~/.claude/skills/
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/production-ready-checklist.git
+git clone https://github.com/byteweb-in/production-ready-checklist.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills"
 Copy-Item -Recurse -Force production-ready-checklist\production-ready-checklist "$HOME\.claude\skills\"
 ```
@@ -124,7 +124,7 @@ Created and maintained by [ByteWeb IT Solutions Private Limited](https://byteweb
 If you share, adapt or publish this skill, please credit us with a link:
 
 ```markdown
-Based on the [Production-Ready Checklist](https://github.com/YOUR-USERNAME/production-ready-checklist) by [ByteWeb IT Solutions](https://byteweb.in)
+Based on the [Production-Ready Checklist](https://github.com/byteweb-in/production-ready-checklist) by [ByteWeb IT Solutions](https://byteweb.in)
 ```
 
 ## License
